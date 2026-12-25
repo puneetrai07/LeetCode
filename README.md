@@ -167,6 +167,7 @@
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Puneetpotter/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Puneetpotter/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -177,6 +178,7 @@
 | [0189-rotate-array](https://github.com/Puneetpotter/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Puneetpotter/LeetCode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Puneetpotter/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Puneetpotter/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Puneetpotter/LeetCode/tree/master/0788-rotated-digits) |
 | [2409-count-days-spent-together](https://github.com/Puneetpotter/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Puneetpotter/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -185,6 +187,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Puneetpotter/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Puneetpotter/LeetCode/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Puneetpotter/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Puneetpotter/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Dynamic Programming
 |  |
@@ -218,4 +221,8 @@
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Puneetpotter/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Puneetpotter/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
